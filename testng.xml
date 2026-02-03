@@ -1,0 +1,8 @@
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+    <class name="testcases.Login_Page"/>
+    <class name="testcases.Purchase_Indent_Page"/>
+    </classes>
+  </test>
+</suite>
